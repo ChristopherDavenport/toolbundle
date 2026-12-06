@@ -5,7 +5,7 @@ All user-visible changes to this library. The format follows
 uses [Semantic Versioning](https://semver.org/); before v1.0.0 minor
 versions may break the API.
 
-## Unreleased
+## v0.0.4 - 2026-12-05
 
 - Dependencies: agenttool v0.0.29 to v0.0.32 (with `mcp`'s
   agenttool/mcpclient and agenttool/mcpserver), agentskill v0.0.12 to
