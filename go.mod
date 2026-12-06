@@ -3,8 +3,8 @@ module github.com/ChristopherDavenport/toolbundle
 go 1.25
 
 require (
-	github.com/ChristopherDavenport/agentskill v0.0.13
-	github.com/ChristopherDavenport/agenttool v0.0.31
+	github.com/ChristopherDavenport/agentskill v0.0.14
+	github.com/ChristopherDavenport/agenttool v0.0.32
 )
 
 require (
