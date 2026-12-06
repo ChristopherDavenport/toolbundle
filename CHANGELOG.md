@@ -5,6 +5,13 @@ All user-visible changes to this library. The format follows
 uses [Semantic Versioning](https://semver.org/); before v1.0.0 minor
 versions may break the API.
 
+## Unreleased
+
+- Dependencies: agenttool v0.0.29 to v0.0.32 (with `mcp`'s
+  agenttool/mcpclient and agenttool/mcpserver), agentskill v0.0.12 to
+  v0.0.14, and openresponses v0.0.17 to v0.0.22. No entry changes from
+  the bump alone.
+
 ## v0.0.3 - 2026-11-03
 
 - Fixed: `mcp` required agenttool/mcpserver v0.0.18, which serves no
