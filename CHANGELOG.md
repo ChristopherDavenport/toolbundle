@@ -7,9 +7,11 @@ versions may break the API.
 
 ## Unreleased
 
-- Dependencies: agenttool v0.0.51, up from v0.0.32 (with `mcp`'s
-  agenttool/mcpclient and agenttool/mcpserver), and openresponses v0.0.27,
-  up from v0.0.22.
+- **Breaking.** The module requires Go 1.26 (was 1.25), as openresponses
+  does from v0.0.28. A module that requires this one has to declare Go 1.26
+  too.
+- Dependencies: agentskill v0.0.15, up from v0.0.14; agenttool,
+  agenttool/mcpclient and agenttool/mcpserver v0.0.52, up from v0.0.32.
 
 ## v0.0.4 - 2026-12-05
 
