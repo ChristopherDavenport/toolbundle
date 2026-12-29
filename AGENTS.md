@@ -14,7 +14,7 @@ the changelog and the pull request.
 | `.`   | `…/toolbundle`         | the program, the skill and `Command` |
 | `mcp` | `…/toolbundle/mcp`     | the `mcp` command, over `agenttool/mcpserver` |
 
-- Go 1.25 is the floor. The root package name is `toolbundle`.
+- Go 1.26 is the floor. The root package name is `toolbundle`.
 - The root depends on `github.com/ChristopherDavenport/agenttool`
   (the contract and its `cli` package),
   `github.com/ChristopherDavenport/agentskill` and the standard library.

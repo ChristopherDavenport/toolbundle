@@ -5,6 +5,14 @@ All user-visible changes to this library. The format follows
 uses [Semantic Versioning](https://semver.org/); before v1.0.0 minor
 versions may break the API.
 
+## Unreleased
+
+- **Breaking.** The module requires Go 1.26 (was 1.25), as openresponses
+  does from v0.0.28. A module that requires this one has to declare Go 1.26
+  too.
+- Dependencies: agentskill v0.0.15, up from v0.0.14; agenttool,
+  agenttool/mcpclient and agenttool/mcpserver v0.0.52, up from v0.0.32.
+
 ## v0.0.4 - 2026-12-05
 
 - Dependencies: agenttool v0.0.29 to v0.0.32 (with `mcp`'s

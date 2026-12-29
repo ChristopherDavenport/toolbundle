@@ -1,6 +1,6 @@
 module github.com/ChristopherDavenport/toolbundle/mcp
 
-go 1.25.0
+go 1.26.0
 
 // The root requirement names the version this module is released at,
 // and the replace below points at the tree so the release commit can
@@ -10,15 +10,15 @@ go 1.25.0
 require github.com/ChristopherDavenport/toolbundle v0.0.4
 
 require (
-	github.com/ChristopherDavenport/agenttool v0.0.32
-	github.com/ChristopherDavenport/agenttool/mcpclient v0.0.32
-	github.com/ChristopherDavenport/agenttool/mcpserver v0.0.32
+	github.com/ChristopherDavenport/agenttool v0.0.52
+	github.com/ChristopherDavenport/agenttool/mcpclient v0.0.52
+	github.com/ChristopherDavenport/agenttool/mcpserver v0.0.52
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 )
 
 require (
-	github.com/ChristopherDavenport/agentskill v0.0.14 // indirect
-	github.com/ChristopherDavenport/openresponses v0.0.22 // indirect
+	github.com/ChristopherDavenport/agentskill v0.0.15 // indirect
+	github.com/ChristopherDavenport/openresponses v0.0.28 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
